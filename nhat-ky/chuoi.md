@@ -13,3 +13,4 @@ Mỗi ngày một dòng, do bot `.github/workflows/giu-chuoi.yml` ghi.
 - 2026-11-29 · 03:32 · tiếp tục học và làm SubelJapan
 - 2026-11-30 · 03:52 · tiếp tục học và làm SubelJapan
 - 2026-12-01 · 03:29 · tiếp tục học và làm SubelJapan
+- 2026-12-02 · 11:58 · tiếp tục học và làm SubelJapan
